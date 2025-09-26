@@ -1,0 +1,140 @@
+.container{
+    background-color: rgb(59, 59, 59);
+    width: 1830px;
+    height: 200px;
+}
+.margin10{
+    margin: 10px;
+}
+.flex{
+    display: flex;
+}
+.square{
+    width: 100px;
+    height: 100px;
+    border-radius: 20px;
+}
+.circle{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.ligne{
+    width: 20px;
+    height: 100px;
+    border-radius: 5px;
+}
+.orange{
+    background-color: rgb(255, 102, 0);
+}
+    
+.bleu{ 
+    background-color: blue;  
+}
+.green{
+    background-color: green;
+}
+.orange{
+    background-color: rgb(255, 102, 0);
+}
+.purple{
+    background-color: purple;
+}
+.darkRed{
+    background-color: darkred;
+}
+.grey{
+    background-color: grey;
+}   
+.red{
+    background-color: red;
+}
+.margin45{
+    margin: 45px;
+}
+.around{
+    justify-content: space-around;
+}
+.rotating{
+    animation: rotating 5s linear infinite;
+}
+@keyframes rotating{
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+.rotating2{
+    animation: rotating2 5s linear infinite;
+}
+@keyframes rotating2{
+    from {
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+
+}
+.rotating3{
+    animation: rotating3 0.5s linear infinite;
+}
+@keyframes rotating3{
+    from {
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.rond:hover{
+   transform: scale(1.3);
+   transition: 0.5s;
+   background-color: aqua;
+}
+.ola:hover{
+    transform: scale(0.8);
+    transition: 0.8s;
+    background-color: darkred;
+    border-radius: 50px;
+}
+.noah:hover{
+    border-radius: 0px;
+    transition: 1s;
+    background-color: yellow;
+}
+.lili{
+    animation: lili 2s ease infinite alternate-reverse;
+}
+@keyframes lili{
+    from{
+        transform: translate(0px);
+    }
+    to{
+        transform: translate(100px);
+    }
+}
+.ali{
+    animation: ali 2s ease infinite alternate-reverse;
+}
+@keyframes ali{
+    from{
+        transform: translate(100px);
+    }
+    to{
+        transform: translate(0px);
+    }
+}
+.translate{
+    animation: translate 2s ease infinite alternate-reverse;
+}
+@keyframes translate{
+    from{
+        transform: translateY(0px);
+    }
+    to{
+        transform: translateY(-40px);
+    }
+}

@@ -1,0 +1,36 @@
+table, th, td {
+    border: solid 2px black;
+    border-collapse: collapse;
+    padding: 2px;
+    text-align: center;
+}
+
+.tab,td 
+{
+    padding: 20px;
+}
+
+
+
+.square{
+    width: 100px;
+    height: 100px;
+}
+.shityColor{
+    background-color: rgb(117, 102, 74);
+}
+.margin10{
+    margin: 10px;
+}
+.flex{
+    display: flex;
+}
+.ws{
+background-color: aliceblue;
+width: 30px;
+height: 30px;
+}
+
+
+
+

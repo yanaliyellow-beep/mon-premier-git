@@ -1,0 +1,12 @@
+.flex{
+    display: flex;
+}
+.navbar{
+    background-color: purple;
+    padding: 3em 1em;
+}
+.logoBlue{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+}

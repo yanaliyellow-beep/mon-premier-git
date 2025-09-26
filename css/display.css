@@ -1,0 +1,38 @@
+
+.rectangleViolet{
+    background-color: violet;
+    width: 300px;
+    height: 600px;
+    align-items: center;
+}
+
+.margin10{
+    margin: 10px;
+}
+.flex{
+    display: flex;
+}
+
+.squarePink{
+    background-color: pink;
+    width: 220px;
+    height: 195px;
+}
+
+.centerAlign
+{
+    justify-content: center;
+}
+
+.squareJaune{
+    background-color: yellow;
+    width: 90px;
+    height: 170px;
+}
+
+.squareVert{
+    background-color: green;
+    width: 70px;
+    height: 70px;
+}
+

@@ -1,0 +1,95 @@
+.container{
+    background-color: black;
+    width: 1830px;
+    height: 150px;
+}
+.margin10{
+    margin: 10px;
+}
+.margin20{
+    margin: 20px;
+}
+.squareOrange{
+    background-color: rgb(255, 115, 0);
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+.flex{
+    display: flex;
+}
+.around{
+    justify-content: space-around;
+}
+.circleBlue{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.squareVert{
+    background-color: green;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+.circleJaune{
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.squareViolet{
+    background-color: purple;
+    width: 100px;
+    width: 100px;
+    border-radius: 10px;
+}
+.circleOrange{
+    background-color: rgb(190, 143, 54);
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.between{
+    justify-content: space-between;
+}
+.circleDarkRed{
+    background-color: darkred;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.squareGris{
+    background-color: gray;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+.circleRed{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.droit{
+    justify-content: flex-end;
+}
+.squareDarkRed{
+    background-color: darkred;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+.circleGris{
+    background-color: gray;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+.squareRed{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
