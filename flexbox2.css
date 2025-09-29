@@ -1,12 +1,99 @@
 .flex{
     display: flex;
 }
-.navbar{
-    background-color: purple;
-    padding: 3em 1em;
+.wrap{
+    flex-wrap: wrap;
 }
-.logoBlue{
+nav{
+    border-radius: 20px;
+    width: 70%;
+    height: 80px;
+}
+ul li{
+    list-style: none;
+    margin: 10px;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+}
+.button{
+    font-size: 22px;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+.nouveau{
+    font-size: 22px;
+    border-radius: 20px;
+    width: 35%;
+    padding: 8px 15px;
+}
+.exporter{
+    font-size: 22px;
+    border-radius: 20px;
+    width: 30%;
+    padding: 8px 15px;
+}
+.logo{
+    border-radius: 20px;
+    width: 10%;
+    height: 80px;
+    font-size: 22px;
+    text-align: center;
+}
+.purple{
+    background-color: purple;
+}
+.blue{
     background-color: blue;
-    width: 100px;
+}
+.barre{
+    border-radius: 20px;
+    width: 20%;
+    height: 80px;
+}
+.barre input{
+    width: 35%;
+    height: 40px;
+    border: none;
+    border-radius: 15px;
+}
+.orange{
+    background-color: orange;
+}
+.margin10{
+    margin: 10px;
+}
+.lightBlue{
+    background-color: rgb(94, 198, 233);
+}
+.turquoise{
+    background-color: turquoise;
+}
+.green{
+    background-color: green;
+}
+.red{
+    background-color: red;
+}
+.pink{
+    background-color: pink;
+}
+.cyan{
+    background-color: cyan;
+}
+.column{
+    flex-direction: column;
+}
+.container{
+    width: 15%;
     height: 100px;
+    align-content: stretch;
+    gap: 20px;
+}
+.button2{
+    font-size: 22px;
+    padding: 8px 15px;
+    border-radius: 10px;
 }
