@@ -2,18 +2,45 @@
 <html lang="fr">
 <head>
     <meta charset="UTF -8">
+    <meta name="description" content="esta vaina me saco canas verdes">
     <meta name="viewport" content="width=device-width, initial">
-    <link rel="stylesheet" href="flexbox2.css">
+    <meta name="author" content="Yanali">
+    <link rel="stylesheet" href="flexbox2.2.css">
+    <title>Page avec flexbox</title>
 </head>
 <body>
-<div class="logoBlue flex">.logo</div>
-<nav class="navbar flex"></nav>
+<div class="flex">
+    <div class="logo blue margin10">.logo</div>
+    <nav class="flex wrap purple margin10">
+        <ul class="flex wrap">
+            <li><a href="" class="button lightBlue">Accueil</a></li>
+            <li><a href="" class="button turquoise">Projets</a></li>
+            <li><a href="" class="button green">Stats</a></li>
+            <li><a href="" class="button orange">Tâches</a></li>
+            <li><a href="" class="button red">Équipe</a></li>
+            <li><a href="" class="button pink">Docs</a></li>
+            <li><a href="" class="button cyan">Paramètres</a></li>
+        </ul>
+    </nav>
+    <div class="flex barre orange margin10">
+        <ul class="flex">
+            <input type="search" placeholder="Recherche...">
+            <li><a href="" class="nouveau lightBlue">+Nouveau</a></li>
+            <li><a href="" class="exporter green">Exporter</a></li>
+        </ul>
+    </div>
+</div>
+<div>
+    <div class="container flex column margin10">
+        <div class="button2 pink">.menu</div>
+        <div class="button2 lightBlue">Dashboard</div>
+        <div class="button2 turquoise">Activité</div>
+        <div class="button2 red">Kanban</div>
+        <div class="button2 cyan">Reporting</div>
+        <div class="button2 green">Paramètres</div> 
+    </div>
 
 
 
-
-
-
-
-</body>
-</html>
+    
+</div>
